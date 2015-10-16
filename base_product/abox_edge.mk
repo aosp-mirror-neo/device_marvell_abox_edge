@@ -25,3 +25,5 @@ PRODUCT_DEVICE := abox_edge
 PRODUCT_COPY_FILES += \
   device/marvell/abox_edge/base_product/weaved.conf:system/etc/weaved/weaved.conf
 
+PRODUCT_PACKAGES += \
+    bootctrl.mrvl
