@@ -17,7 +17,10 @@
 # Select the SoC
 $(call set_soc, marvell, iap140)
 
-# Enable ext4 image build if the flash type is emmc
+# Add wifi controlller
+$(call add_peripheral, marvell, wifi/sd8xxx)
+
+# Enable ext4 image building if the flash type is emmc
 TARGET_USERIMAGES_USE_EXT4 := true
 
 BOARD_SYSTEMIMAGE_PARTITION_SIZE := 1073741824
