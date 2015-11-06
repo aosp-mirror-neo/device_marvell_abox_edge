@@ -14,8 +14,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-${ANDROID_PRODUCT_OUT}/mkmrvlimg
-
+# Marvell A/B Boot Provision Script
 fastboot \
   flash partition ${ANDROID_BUILD_TOP}/vendor/bsp/marvell/device/abox_edge/bin/primary_gpt \
   flash misc ${ANDROID_BUILD_TOP}/vendor/bsp/marvell/device/abox_edge/bin/misc.bin \
@@ -23,8 +22,10 @@ fastboot \
   flash pbootloader ${ANDROID_BUILD_TOP}/vendor/bsp/marvell/device/abox_edge/bootloader/u-boot.bin \
   erase rbootloader \
   flash rbootloader ${ANDROID_BUILD_TOP}/vendor/bsp/marvell/device/abox_edge/bootloader/u-boot.bin \
-  flash boot ${ANDROID_PRODUCT_OUT}/boot.img \
-  flash system ${ANDROID_PRODUCT_OUT}/system.img \
+  flash boot_a ${ANDROID_PRODUCT_OUT}/boot.img \
+  flash system_a ${ANDROID_PRODUCT_OUT}/system.img \
   flash userdata ${ANDROID_PRODUCT_OUT}/userdata.img \
   flash cache ${ANDROID_PRODUCT_OUT}/cache.img \
-  flash recovery ${ANDROID_PRODUCT_OUT}/recovery.img "$@"
+  flash recovery ${ANDROID_PRODUCT_OUT}/recovery.img \
+  erase boot_b \
+  erase system_b "$@"

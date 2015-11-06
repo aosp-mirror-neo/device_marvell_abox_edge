@@ -32,7 +32,6 @@ BOARD_FLASH_BLOCK_SIZE := 512
 
 PRODUCT_COPY_FILES += \
     device/marvell/abox_edge/fstab:root/fstab.${soc_name} \
-    device/marvell/abox_edge/mkmrvlimg:mkmrvlimg \
     device/marvell/abox_edge/provision-device:provision-device
 
 # Must be defined at the end of the file
