@@ -32,7 +32,8 @@ BOARD_FLASH_BLOCK_SIZE := 512
 
 PRODUCT_COPY_FILES += \
     device/marvell/abox_edge/fstab:root/fstab.${soc_name} \
-    device/marvell/abox_edge/provision-device:provision-device
+    device/marvell/abox_edge/provision-device:provision-device \
+    device/marvell/abox_edge/provision-sfbin:provision-sfbin
 
 # Must be defined at the end of the file
 $(call add_device_packages)
