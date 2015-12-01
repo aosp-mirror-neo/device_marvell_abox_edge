@@ -35,5 +35,9 @@ PRODUCT_COPY_FILES += \
     device/marvell/abox_edge/provision-device:provision-device \
     device/marvell/abox_edge/provision-sfbin:provision-sfbin
 
+# Add media codec support
+PRODUCT_COPY_FILES += \
+    frameworks/av/media/libstagefright/data/media_codecs_google_audio.xml:system/etc/media_codecs.xml
+
 # Must be defined at the end of the file
 $(call add_device_packages)
