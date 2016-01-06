@@ -28,5 +28,4 @@ fastboot \
   flash system_b ${ANDROID_PRODUCT_OUT}/system.img \
   flash userdata ${ANDROID_PRODUCT_OUT}/userdata.img \
   flash cache ${ANDROID_PRODUCT_OUT}/cache.img \
-  flash recovery ${ANDROID_PRODUCT_OUT}/recovery.img \
-  --set-active=_a "$@"
+  flash recovery ${ANDROID_PRODUCT_OUT}/recovery.img
