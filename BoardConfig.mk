@@ -39,5 +39,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     frameworks/av/media/libstagefright/data/media_codecs_google_audio.xml:system/etc/media_codecs.xml
 
+vendor_partition_directory := vendor/bsp/marvell/device/abox_edge
+BRILLO_VENDOR_PARTITIONS := \
+    $(vendor_partition_directory):bin/primary_gpt \
+    $(vendor_partition_directory):bin/misc.bin \
+    $(vendor_partition_directory):bootloader/u-boot.bin
+
 # Must be defined at the end of the file
 $(call add_device_packages)
