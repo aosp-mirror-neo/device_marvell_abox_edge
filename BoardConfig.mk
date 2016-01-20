@@ -32,8 +32,7 @@ BOARD_FLASH_BLOCK_SIZE := 512
 
 PRODUCT_COPY_FILES += \
     device/marvell/abox_edge/fstab:root/fstab.${soc_name} \
-    device/marvell/abox_edge/provision-device:provision-device \
-    device/marvell/abox_edge/provision-sfbin:provision-sfbin
+    device/marvell/abox_edge/provision-device:provision-device
 
 # Add media codec support
 PRODUCT_COPY_FILES += \
