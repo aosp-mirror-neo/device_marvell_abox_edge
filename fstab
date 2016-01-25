@@ -1,4 +1,5 @@
 /dev/block/platform/soc.2/d4200000.axi/d4281000.sdh/by-name/system     /system       ext4      rw                                                          wait,slotselect
 /dev/block/platform/soc.2/d4200000.axi/d4281000.sdh/by-name/userdata   /data         ext4      discard,noatime,nosuid,nodev,nomblk_io_submit,errors=panic  wait,check,encryptable=footer
 /dev/block/platform/soc.2/d4200000.axi/d4281000.sdh/by-name/cache      /cache        ext4      discard,noatime,nosuid,nodev,nomblk_io_submit,errors=panic  wait,check
-/dev/block/platform/soc.2/d4200000.axi/d4281000.sdh/by-name/misc       /misc         emmc      defaults                                            defaults
+/dev/block/platform/soc.2/d4200000.axi/d4281000.sdh/by-name/misc       /misc         emmc      defaults                                                    defaults
+/dev/block/platform/soc.2/d4200000.axi/d4281000.sdh/by-name/secure     /teesst       ext4      rw                                                          wait
