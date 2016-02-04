@@ -31,6 +31,5 @@ fastboot \
   flash system_b ${OS}/system.img \
   flash userdata ${OS}/userdata.img \
   flash cache ${OS}/cache.img \
-  flash recovery ${OS}/recovery.img \
   flash secure ${VENDOR}/bootloader/teesst.img \
   --set-active=_a "$@"
