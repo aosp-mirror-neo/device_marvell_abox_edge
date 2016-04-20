@@ -42,7 +42,8 @@ vendor_partition_directory := vendor/bsp/marvell/device/abox_edge
 BRILLO_VENDOR_PARTITIONS := \
     $(vendor_partition_directory):bin/primary_gpt \
     $(vendor_partition_directory):bin/misc.bin \
-    $(vendor_partition_directory):bootloader/u-boot.bin
+    $(vendor_partition_directory):bootloader/u-boot.bin \
+    $(vendor_partition_directory):bootloader/teesst.img
 
 # Must be defined at the end of the file
 $(call add_device_packages)
