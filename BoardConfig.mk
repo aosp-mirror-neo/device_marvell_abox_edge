@@ -30,6 +30,8 @@ BOARD_CACHEIMAGE_PARTITION_SIZE := 268435456
 BOARD_CACHEIMAGE_FILE_SYSTEM_TYPE := ext4
 BOARD_FLASH_BLOCK_SIZE := 512
 
+TARGET_BOARD_INFO_FILE := device/marvell/abox_edge/board-info.txt
+
 PRODUCT_COPY_FILES += \
     device/marvell/abox_edge/fstab:root/fstab.${soc_name} \
     device/marvell/abox_edge/provision-device:provision-device
